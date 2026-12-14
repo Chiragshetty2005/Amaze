@@ -116,7 +116,7 @@ export function AdminProfilePage() {
               <p className="body-5 text-ink">
                 AmazeCare Clinic
                 <span className="mt-0.5 block caption-5 text-muted">
-                  4th Floor, 12th Main Road, Indiranagar
+                  100 Feet Road, Indiranagar
                   <br />
                   Bengaluru 560038
                 </span>

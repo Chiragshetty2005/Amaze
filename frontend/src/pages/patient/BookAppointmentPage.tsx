@@ -374,8 +374,8 @@ export function BookAppointmentPage() {
               </dl>
 
               <p className="caption-5 text-muted">
-                AmazeCare Clinic, 4th Floor, 12th Main Road, Indiranagar,
-                Bengaluru.
+                AmazeCare Clinic, 100 Feet Road, Indiranagar,
+                Bengaluru 560038.
               </p>
             </div>
           </div>

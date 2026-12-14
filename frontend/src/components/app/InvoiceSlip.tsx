@@ -25,7 +25,7 @@ export function InvoiceSlip({
           <div className="flex flex-col gap-2">
             <Logo />
             <p className="caption-5 text-muted">
-              AmazeCare Clinic, 4th Floor, 12th Main Road
+              AmazeCare Clinic, 100 Feet Road
               <br />
               Indiranagar, Bengaluru 560038
             </p>

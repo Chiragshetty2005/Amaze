@@ -47,5 +47,5 @@ export function getAreasOfCare(specializationId: string): string[] {
 
 export const clinicAddress = {
   name: 'AmazeCare Clinic',
-  lines: ['4th Floor, 12th Main Road', 'Indiranagar, Bengaluru 560038'],
+  lines: ['100 Feet Road', 'Indiranagar, Bengaluru 560038'],
 }
