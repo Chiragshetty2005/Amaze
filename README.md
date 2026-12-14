@@ -82,7 +82,7 @@ npm ci
 npm run dev
 ```
 
-The Vite app runs on `http://localhost:5173`. During API integration, point the frontend at `http://localhost:5250` or use the Docker web proxy at `/api`.
+The Vite app runs on `http://localhost:5173` and proxies `/api/v1`, `/health`, and `/swagger` to the API at `http://localhost:5250`. Start the API first, then open the frontend.
 
 ### Tests
 

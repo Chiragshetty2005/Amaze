@@ -6,6 +6,7 @@ Thumbs.db
 **/bin/
 **/obj/
 backend/logs/
+backend/src/AmazeCare.Api/logs/
 TestResults/
 coverage/
 
