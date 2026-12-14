@@ -88,6 +88,7 @@ export function PatientProfilePage() {
         name: values.name,
         phone: values.phone,
         photoUrl,
+        removePhoto: !photoUrl,
       })
       if (!result.ok) {
         toast.error(result.message)

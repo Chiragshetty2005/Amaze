@@ -76,8 +76,10 @@ public sealed class UpdateProfileRequest
     [MaxLength(32)]
     public string? Phone { get; set; }
 
-    [MaxLength(500)]
+    [MaxLength(3_000_000)]
     public string? PhotoUrl { get; set; }
+
+    public bool RemovePhoto { get; set; }
 }
 
 public sealed record SessionUserDto(

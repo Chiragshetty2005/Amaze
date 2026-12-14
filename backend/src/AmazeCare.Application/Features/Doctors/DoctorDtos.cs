@@ -49,7 +49,7 @@ public sealed class CreateDoctorRequest
     [MaxLength(60)]
     public string? Room { get; set; }
 
-    [MaxLength(500)]
+    [MaxLength(3_000_000)]
     public string? PhotoUrl { get; set; }
 
     public List<DoctorAvailabilityInput> Availability { get; set; } = [];
@@ -84,7 +84,7 @@ public sealed class UpdateDoctorRequest
     [MaxLength(60)]
     public string? Room { get; set; }
 
-    [MaxLength(500)]
+    [MaxLength(3_000_000)]
     public string? PhotoUrl { get; set; }
 
     public List<DoctorAvailabilityInput> Availability { get; set; } = [];
@@ -110,7 +110,7 @@ public sealed class UpdateOwnDoctorRequest
     [Required, MaxLength(2000)]
     public string Bio { get; set; } = string.Empty;
 
-    [MaxLength(500)]
+    [MaxLength(3_000_000)]
     public string? PhotoUrl { get; set; }
 }
 

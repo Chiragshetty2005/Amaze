@@ -276,7 +276,11 @@ public sealed class AuthService(
             user.Phone = request.Phone.Trim();
         }
 
-        if (request.PhotoUrl is not null)
+        if (request.RemovePhoto)
+        {
+            user.PhotoUrl = null;
+        }
+        else if (request.PhotoUrl is not null)
         {
             user.PhotoUrl = string.IsNullOrWhiteSpace(request.PhotoUrl) ? null : request.PhotoUrl.Trim();
         }

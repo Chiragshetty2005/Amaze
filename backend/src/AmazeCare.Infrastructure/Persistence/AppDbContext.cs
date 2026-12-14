@@ -37,7 +37,7 @@ public sealed class AppDbContext(DbContextOptions<AppDbContext> options)
             entity.Property(item => item.Email).HasMaxLength(256).IsRequired();
             entity.Property(item => item.Phone).HasMaxLength(32).IsRequired();
             entity.Property(item => item.PasswordHash).HasMaxLength(200).IsRequired();
-            entity.Property(item => item.PhotoUrl).HasMaxLength(500);
+            entity.Property(item => item.PhotoUrl).HasColumnType("nvarchar(max)");
             entity.Property(item => item.Role).HasConversion<string>().HasMaxLength(20).IsRequired();
             entity.HasIndex(item => item.Email).IsUnique();
             entity.HasIndex(item => new { item.Role, item.IsActive });

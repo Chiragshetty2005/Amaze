@@ -51,6 +51,7 @@ interface AuthContextValue {
     name?: string
     phone?: string
     photoUrl?: string
+    removePhoto?: boolean
   }) => Promise<AuthResult>
   changePassword: (current: string, next: string) => Promise<AuthResult>
 }
@@ -211,6 +212,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           name: patch.name,
           phone: patch.phone,
           photoUrl: patch.photoUrl,
+          removePhoto: patch.removePhoto ?? false,
         },
       })
       const session = getStoredSession()

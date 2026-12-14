@@ -124,7 +124,8 @@ export function DoctorProfilePage() {
       const result = await updateProfile({
         name: values.name,
         phone: values.phone,
-        photoUrl,
+        photoUrl: photoUrl ?? doctor.photoUrl,
+        removePhoto: !photoUrl,
       })
       if (!result.ok) {
         toast.error(result.message)
